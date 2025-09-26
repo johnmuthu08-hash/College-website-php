@@ -1,0 +1,100 @@
+<?php
+// index.php - A single-file demonstration of a simple college website
+
+// This is where you would define variables that might change per page
+$page_title = "Home | SIWS College";
+
+// All of the HTML from header.php goes here
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><?php echo $page_title; ?></title>
+    <style>
+        /* All of the CSS from style.css goes here */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+        }
+        header {
+            background: #004d99;
+            color: #fff;
+            padding: 1em 0;
+            text-align: center;
+        }
+        header .logo a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        main {
+            padding: 20px;
+            max-width: 960px;
+            margin: auto;
+        }
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 1em 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.php">SIWS College</a>
+            </div>
+            <ul>
+                <li><a href="index.php">Home</a></li>
+                <li><a href="about.php">About</a></li>
+                <li><a href="admissions.php">Admissions</a></li>
+                <li><a href="contact.php">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <?php
+    // All of the content from index.php goes here
+    ?>
+    <main>
+        <h2>Welcome to SIWS College</h2>
+        <p>We are a leading institution dedicated to providing quality education. Explore our programs, faculty, and campus life.</p>
+        <section>
+            <h3>About Us</h3>
+            <p>Our mission is to foster a vibrant academic community and empower students to become future leaders.</p>
+        </section>
+    </main>
+
+    <?php
+    // All of the HTML from footer.php goes here
+    ?>
+    <footer>
+        <p>&copy; <?php echo date("Y"); ?> SIWS College. All Rights Reserved.</p>
+        <p>Designed with PHP</p>
+    </footer>
+</body>
+</html>
